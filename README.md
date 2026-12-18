@@ -88,3 +88,11 @@ The repository contains only the scientific implementation, compact benchmark in
 ## Citation
 
 Please cite this software using the metadata provided in `CITATION.cff`. Citation details for the accompanying manuscript will be added if and when they become available.
+
+## Laboratory affiliation
+
+This research software is associated with
+[DeepLab — Geophysics Laboratory](https://github.com/DeepLab-Unicamp),
+Institute of Geosciences, University of Campinas (UNICAMP), Brazil.
+
+[Laboratory website](https://www.ige.unicamp.br/geofisica/)
